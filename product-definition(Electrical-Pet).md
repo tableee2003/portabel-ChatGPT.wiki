@@ -1,0 +1,1 @@
+we decided to apply AI applications in the course. We want to make an electrical pet dog, with functions like emotional (visual) & sound detecting. We may use an MCU with the functions above (Realtek for now) but we still need to discuss the feasibility and collect more creatives.
